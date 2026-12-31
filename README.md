@@ -1,18 +1,12 @@
-# Awesome-Distributed-Compute-Worker-Nodes
+# Awesome Distributed Compute Worker Nodes
 
-## Top Distributed Compute Worker Nodes Ecosystem
+## Top Distributed Compute Worker Nodes, Task Queues & Serverless Orchestration Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on Distributed Task Execution, Parallel Worker Pools, Serverless Compute Nodes & Durable Job Orchestration*  
-
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Distributed Compute Worker Nodes**. These tools manage worker fleets, dynamically scale compute nodes, dispatch parallel tasks, handle retries and state recovery, and orchestrate CPU/GPU workloads across distributed clusters and cloud infrastructure.
+This repository tracks the top **SaaS platforms** and **open-source projects** for **Distributed Compute Worker Nodes**. Whether you are building **distributed task queues**, **serverless GPU worker pools**, **durable execution engines**, or **Kubernetes autoscaling clusters**, these tools manage worker fleets, dynamically scale compute nodes, dispatch parallel tasks, handle retries and state recovery, and orchestrate CPU/GPU workloads across cloud infrastructure.
 
 
 
