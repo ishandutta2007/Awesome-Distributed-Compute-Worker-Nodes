@@ -1,2 +1,139 @@
 # Awesome-Distributed-Compute-Worker-Nodes
 
+# Top Distributed Compute Worker Nodes Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Distributed Task Execution, Parallel Worker Pools, Serverless Compute Nodes & Durable Job Orchestration*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Distributed Compute Worker Nodes**. These tools manage worker fleets, dynamically scale compute nodes, dispatch parallel tasks, handle retries and state recovery, and orchestrate CPU/GPU workloads across distributed clusters and cloud infrastructure.
+
+**Examples** include Elastic Worker Nodes, Modal, Anyscale, Ray Cloud, RunPod, Temporal Cloud, Databricks, Coiled, Prefect Cloud, and Trigger.dev (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, distributed Python/Go task queues, actor-based compute clusters, durable workflow workers, and autoscaling node managers — ideal for distributed systems engineers, ML infrastructure teams, and backend developers building fault-tolerant worker architectures.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[Elastic Worker Nodes (Elastic Cloud)](https://elastic.co)**  
+  Dedicated compute nodes within Elastic Cloud and Elastic Stack handling background machine learning jobs, rollup tasks, transforms, and distributed search/indexing execution.
+
+- **[Modal](https://modal.com)**  
+  Serverless cloud compute platform allowing developers to run Python functions, parallel worker pools, and GPU inference tasks in sub-second cold-start containers.
+
+- **[Anyscale](https://anyscale.com)**  
+  Managed AI and Python compute platform built by the creators of Ray offering autoscaling worker clusters, fault-tolerant job execution, and distributed ML serving.
+
+- **[Ray Cloud / Anyscale Workspaces](https://ray.io)**  
+  Cloud-hosted distributed compute environment simplifying multi-node Ray cluster provisioning, worker autoscaling, and distributed actor orchestration.
+
+- **[RunPod](https://runpod.io)**  
+  Globally distributed GPU cloud platform providing serverless worker endpoints and dedicated compute pods for AI inference, training, and batch processing.
+
+- **[Temporal Cloud](https://temporal.io)**  
+  Managed durable execution service coordinating fault-tolerant worker processes, long-running workflows, and automatic retries at massive scale.
+
+- **[Databricks](https://databricks.com)**  
+  Unified data and AI compute platform orchestrating autoscaling Spark driver and worker nodes for large-scale ETL, streaming, and distributed ML workloads.
+
+- **[Coiled](https://coiled.io)**  
+  Cloud-hosted distributed Python compute platform automating Dask worker cluster provisioning, spot instance management, and parallel data processing on AWS, GCP, and Azure.
+
+- **[Prefect Cloud](https://prefect.io)**  
+  Managed workflow orchestration control plane coordinating hybrid push/pull worker pools across Kubernetes, Docker, and serverless cloud runtimes.
+
+- **[Trigger.dev](https://trigger.dev)**  
+  Open-source-backed cloud background jobs platform providing long-running serverless workers without timeouts, automatic retries, and queue concurrency controls.
+
+## Open-Source GitHub Projects
+
+- **[Ray](https://github.com)**  
+  Unified open-source framework for scaling AI and Python applications from a single laptop to massive distributed clusters of stateful actors and stateless worker tasks.
+
+- **[Dask](https://github.com)**  
+  Flexible open-source parallel computing library for Python featuring dynamic task scheduling and distributed worker clusters for NumPy, pandas, and custom workloads.
+
+- **[Temporal](https://github.com)**  
+  Industry-standard open-source durable execution platform orchestrating resilient worker nodes that survive process crashes, network partitions, and infrastructure failures.
+
+- **[Celery](https://github.com)**  
+  Battle-tested open-source distributed task queue for Python supporting real-time task execution, worker pools, periodic scheduling, and Redis/RabbitMQ brokers.
+
+- **[Dramatiq](https://github.com)**  
+  Fast, reliable open-source background task processing library for Python emphasizing simplicity, automatic retries, rate limiting, and multi-threaded worker nodes.
+
+- **[Taskiq](https://github.com)**  
+  Modern open-source asynchronous distributed task queue for Python with native `asyncio` support, dependency injection, and pluggable worker brokers.
+
+- **[Hatchet](https://github.com)**  
+  Distributed, fault-tolerant open-source task queue and workflow engine engineered for high-throughput background workers, concurrency limits, and durable step execution.
+
+- **[Trigger.dev (Self-Hosted)](https://github.com)**  
+  Open-source background jobs framework enabling developers to run long-running, checkpointed worker tasks in TypeScript/JavaScript with zero timeout limits.
+
+- **[Inngest](https://github.com)**  
+  Open-source event-driven durable execution engine coordinating step functions, automatic retries, throttling, and distributed worker queues.
+
+- **[Restate](https://github.com)**  
+  Lightweight open-source distributed runtime written in Rust for building resilient microservices, durable async/await workflows, and stateful worker pools.
+
+- **[River](https://github.com)**  
+  Fast, robust open-source job and worker queue for Go backed natively by PostgreSQL for transactional job enqueueing and high-concurrency worker execution.
+
+- **[Asynq](https://github.com)**  
+  Simple, reliable, and efficient open-source distributed task queue in Go backed by Redis featuring priority queues, worker concurrency controls, and a web monitoring UI.
+
+- **[BullMQ](https://github.com)**  
+  High-performance open-source Node.js message queue and batch processing system built on Redis supporting parent-child job flows, rate-limited workers, and repeatable jobs.
+
+- **[Apache Spark](https://github.com)**  
+  Leading open-source distributed compute engine coordinating driver and executor worker nodes across Kubernetes, YARN, and standalone clusters.
+
+- **[Kueue](https://github.com)**  
+  Official Kubernetes SIG open-source job queueing controller managing cluster quotas, multi-tenant resource sharing, and dynamic worker pod admission.
+
+- **[Volcano](https://github.com)**  
+  CNCF open-source batch scheduling system built on Kubernetes providing gang scheduling, fair-share queues, and high-performance worker node management for AI/HPC.
+
+- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com)**  
+  CNCF-graduated open-source event-driven autoscaler dynamically scaling Kubernetes worker pods from zero to thousands based on queue depth and telemetry metrics.
+
+- **[Nomad (HashiCorp)](https://github.com)**  
+  Simple, flexible open-source workload orchestrator capable of scheduling containerized, binary, and batch worker nodes across on-prem and multi-cloud clusters.
+
+### Additional Strong Open-Source Options
+
+- **[Karpenter](https://github.com)** for just-in-time Kubernetes worker node provisioning and automated cluster consolidation.
+- **[Argo Workflows](https://github.com)** for container-native parallel DAG execution and step-based worker pods on Kubernetes.
+- **[SkyPilot](https://github.com)** for launching and managing distributed batch and GPU worker clusters across any cloud provider seamlessly.
+- **[Apache Airflow (CeleryExecutor / KubernetesExecutor)](https://github.com)** for orchestrating scheduled data pipelines across distributed worker pools.
+- Many community **Redis + Python/Go worker boilerplates** and **Kubernetes GPU operator + Ray cluster Helm charts**.
+
+**Frameworks for building custom systems**: Combine **Ray** or **Dask** (distributed Python compute) with **Temporal** or **Hatchet** (durable task orchestration), **KEDA + Karpenter** (event-driven pod and node autoscaling), and **Prometheus + Grafana** (worker queue depth & latency monitoring) for resilient distributed compute infrastructure.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Distributed worker nodes executing dynamic or user-supplied payloads must run inside isolated sandboxes (such as gVisor, Firecracker, or rootless containers) with strict CPU/memory quotas and network egress policies.
+- Unbounded worker autoscaling driven by queue spikes or retry loops can cause runaway cloud compute spend; configure maximum concurrency caps, dead-letter queues (DLQs), and exponential backoff policies.
+
+---
+
+**Made for distributed systems engineers, ML infrastructure teams, backend developers, and open-source builders.**  
+Let's make distributed compute worker nodes more open, resilient, and scalable.
