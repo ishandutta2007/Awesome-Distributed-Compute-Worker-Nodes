@@ -169,7 +169,9 @@ Star the repo if you find it useful!
 
 - Unbounded worker autoscaling driven by queue spikes or retry loops can cause runaway cloud compute spend; configure maximum concurrency caps, dead-letter queues (DLQs), and exponential backoff policies.
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Distributed-Compute-Worker-Nodes&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Distributed-Compute-Worker-Nodes&type=date&legend=top-left)
 
 ---
 
