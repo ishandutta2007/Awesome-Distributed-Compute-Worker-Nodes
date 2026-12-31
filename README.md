@@ -1,3 +1,5 @@
+![Awesome Distributed Compute Worker Nodes Banner](assets/banner.svg)
+
 # Awesome Distributed Compute Worker Nodes
 
 ## Top Distributed Compute Worker Nodes, Task Queues & Serverless Orchestration Ecosystem
