@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global distributed compute, serverless worker, and cloud orchestration market is valued at over **$35B+ annually** and is growing rapidly with the surge in AI inference, batch processing, and event-driven microservices. The sector is **moderately fragmented**: hyperscale data platforms like Databricks dominate enterprise analytics, while specialized serverless GPU clouds (Modal, RunPod), durable execution engines (Temporal), and open-source-backed task queues (Trigger.dev, Prefect) compete across developer-first and AI-native workloads.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global distributed compute, serverless worker, and cloud orchestration marke
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Apache Airflow (CeleryExecutor / KubernetesExecutor)](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
   Industry-standard open-source workflow orchestration platform for scheduling and executing distributed data pipelines across Celery and Kubernetes worker pools.
@@ -125,7 +125,7 @@ The global distributed compute, serverless worker, and cloud orchestration marke
 - **[Karpenter](https://github.com/kubernetes-sigs/karpenter)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/karpenter?style=social&color=white)](https://github.com/kubernetes-sigs/karpenter/stargazers)  
   Open-source Kubernetes node lifecycle manager for just-in-time worker node provisioning and automated cluster consolidation.
 
-### Additional Strong Open-Source Options
+### 🌱 Additional Strong Open-Source Options
 
 - Many community **Redis + Python/Go worker boilerplates** and **Kubernetes GPU operator + Ray cluster Helm charts**.
 
@@ -135,7 +135,7 @@ The global distributed compute, serverless worker, and cloud orchestration marke
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -153,7 +153,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
