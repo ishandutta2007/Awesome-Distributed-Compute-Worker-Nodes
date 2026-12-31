@@ -180,3 +180,9 @@ Star the repo if you find it useful!
 **Made for distributed systems engineers, ML infrastructure teams, backend developers, and open-source builders.**  
 
 Let's make distributed compute worker nodes more open, resilient, and scalable.
+
+## 💖 Support
+
+Thank you for exploring and contributing to **Awesome-Distributed-Compute-Worker-Nodes**! If you find this curated list helpful, please **star ⭐, fork 🍴, and share 📢** this repository with your team and community.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
