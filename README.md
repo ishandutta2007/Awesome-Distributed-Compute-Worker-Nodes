@@ -63,127 +63,73 @@ The global distributed compute, serverless worker, and cloud orchestration marke
 
 ## Open-Source GitHub Projects
 
+- **[Apache Airflow (CeleryExecutor / KubernetesExecutor)](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+  Industry-standard open-source workflow orchestration platform for scheduling and executing distributed data pipelines across Celery and Kubernetes worker pools.
 
-
-- **[Ray](https://github.com)**  
-
-  Unified open-source framework for scaling AI and Python applications from a single laptop to massive distributed clusters of stateful actors and stateless worker tasks.
-
-
-
-- **[Dask](https://github.com)**  
-
-  Flexible open-source parallel computing library for Python featuring dynamic task scheduling and distributed worker clusters for NumPy, pandas, and custom workloads.
-
-
-
-- **[Temporal](https://github.com)**  
-
-  Industry-standard open-source durable execution platform orchestrating resilient worker nodes that survive process crashes, network partitions, and infrastructure failures.
-
-
-
-- **[Celery](https://github.com)**  
-
-  Battle-tested open-source distributed task queue for Python supporting real-time task execution, worker pools, periodic scheduling, and Redis/RabbitMQ brokers.
-
-
-
-- **[Dramatiq](https://github.com)**  
-
-  Fast, reliable open-source background task processing library for Python emphasizing simplicity, automatic retries, rate limiting, and multi-threaded worker nodes.
-
-
-
-- **[Taskiq](https://github.com)**  
-
-  Modern open-source asynchronous distributed task queue for Python with native `asyncio` support, dependency injection, and pluggable worker brokers.
-
-
-
-- **[Hatchet](https://github.com)**  
-
-  Distributed, fault-tolerant open-source task queue and workflow engine engineered for high-throughput background workers, concurrency limits, and durable step execution.
-
-
-
-- **[Trigger.dev (Self-Hosted)](https://github.com)**  
-
-  Open-source background jobs framework enabling developers to run long-running, checkpointed worker tasks in TypeScript/JavaScript with zero timeout limits.
-
-
-
-- **[Inngest](https://github.com)**  
-
-  Open-source event-driven durable execution engine coordinating step functions, automatic retries, throttling, and distributed worker queues.
-
-
-
-- **[Restate](https://github.com)**  
-
-  Lightweight open-source distributed runtime written in Rust for building resilient microservices, durable async/await workflows, and stateful worker pools.
-
-
-
-- **[River](https://github.com)**  
-
-  Fast, robust open-source job and worker queue for Go backed natively by PostgreSQL for transactional job enqueueing and high-concurrency worker execution.
-
-
-
-- **[Asynq](https://github.com)**  
-
-  Simple, reliable, and efficient open-source distributed task queue in Go backed by Redis featuring priority queues, worker concurrency controls, and a web monitoring UI.
-
-
-
-- **[BullMQ](https://github.com)**  
-
-  High-performance open-source Node.js message queue and batch processing system built on Redis supporting parent-child job flows, rate-limited workers, and repeatable jobs.
-
-
-
-- **[Apache Spark](https://github.com)**  
-
+- **[Apache Spark](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Leading open-source distributed compute engine coordinating driver and executor worker nodes across Kubernetes, YARN, and standalone clusters.
 
+- **[Ray](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+  Unified open-source framework for scaling AI and Python applications from a single laptop to massive distributed clusters of stateful actors and stateless worker tasks.
 
+- **[Celery](https://github.com/celery/celery)** [![GitHub stars](https://img.shields.io/github/stars/celery/celery?style=social&color=white)](https://github.com/celery/celery/stargazers)  
+  Battle-tested open-source distributed task queue for Python supporting real-time task execution, worker pools, periodic scheduling, and Redis/RabbitMQ brokers.
 
-- **[Kueue](https://github.com)**  
+- **[Temporal](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+  Industry-standard open-source durable execution platform orchestrating resilient worker nodes that survive process crashes, network partitions, and infrastructure failures.
 
-  Official Kubernetes SIG open-source job queueing controller managing cluster quotas, multi-tenant resource sharing, and dynamic worker pod admission.
-
-
-
-- **[Volcano](https://github.com)**  
-
-  CNCF open-source batch scheduling system built on Kubernetes providing gang scheduling, fair-share queues, and high-performance worker node management for AI/HPC.
-
-
-
-- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com)**  
-
-  CNCF-graduated open-source event-driven autoscaler dynamically scaling Kubernetes worker pods from zero to thousands based on queue depth and telemetry metrics.
-
-
-
-- **[Nomad (HashiCorp)](https://github.com)**  
-
+- **[Nomad (HashiCorp)](https://github.com/hashicorp/nomad)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/nomad?style=social&color=white)](https://github.com/hashicorp/nomad/stargazers)  
   Simple, flexible open-source workload orchestrator capable of scheduling containerized, binary, and batch worker nodes across on-prem and multi-cloud clusters.
 
+- **[Argo Workflows](https://github.com/argoproj/argo-workflows)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-workflows?style=social&color=white)](https://github.com/argoproj/argo-workflows/stargazers)  
+  Container-native open-source workflow engine for orchestrating parallel DAG execution and step-based worker pods on Kubernetes.
 
+- **[Trigger.dev (Self-Hosted)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+  Open-source background jobs framework enabling developers to run long-running, checkpointed worker tasks in TypeScript/JavaScript with zero timeout limits.
+
+- **[Dask](https://github.com/dask/dask)** [![GitHub stars](https://img.shields.io/github/stars/dask/dask?style=social&color=white)](https://github.com/dask/dask/stargazers)  
+  Flexible open-source parallel computing library for Python featuring dynamic task scheduling and distributed worker clusters for NumPy, pandas, and custom workloads.
+
+- **[Asynq](https://github.com/hibiken/asynq)** [![GitHub stars](https://img.shields.io/github/stars/hibiken/asynq?style=social&color=white)](https://github.com/hibiken/asynq/stargazers)  
+  Simple, reliable, and efficient open-source distributed task queue in Go backed by Redis featuring priority queues, worker concurrency controls, and a web monitoring UI.
+
+- **[SkyPilot](https://github.com/skypilot-org/skypilot)** [![GitHub stars](https://img.shields.io/github/stars/skypilot-org/skypilot?style=social&color=white)](https://github.com/skypilot-org/skypilot/stargazers)  
+  Open-source framework for launching and managing distributed batch and GPU worker clusters across any cloud provider seamlessly.
+
+- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com/kedacore/keda)** [![GitHub stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
+  CNCF-graduated open-source event-driven autoscaler dynamically scaling Kubernetes worker pods from zero to thousands based on queue depth and telemetry metrics.
+
+- **[BullMQ](https://github.com/taskforcesh/bullmq)** [![GitHub stars](https://img.shields.io/github/stars/taskforcesh/bullmq?style=social&color=white)](https://github.com/taskforcesh/bullmq/stargazers)  
+  High-performance open-source Node.js message queue and batch processing system built on Redis supporting parent-child job flows, rate-limited workers, and repeatable jobs.
+
+- **[Hatchet](https://github.com/hatchet-dev/hatchet)** [![GitHub stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
+  Distributed, fault-tolerant open-source task queue and workflow engine engineered for high-throughput background workers, concurrency limits, and durable step execution.
+
+- **[Volcano](https://github.com/volcano-sh/volcano)** [![GitHub stars](https://img.shields.io/github/stars/volcano-sh/volcano?style=social&color=white)](https://github.com/volcano-sh/volcano/stargazers)  
+  CNCF open-source batch scheduling system built on Kubernetes providing gang scheduling, fair-share queues, and high-performance worker node management for AI/HPC.
+
+- **[Inngest](https://github.com/inngest/inngest)** [![GitHub stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+  Open-source event-driven durable execution engine coordinating step functions, automatic retries, throttling, and distributed worker queues.
+
+- **[River](https://github.com/riverqueue/river)** [![GitHub stars](https://img.shields.io/github/stars/riverqueue/river?style=social&color=white)](https://github.com/riverqueue/river/stargazers)  
+  Fast, robust open-source job and worker queue for Go backed natively by PostgreSQL for transactional job enqueueing and high-concurrency worker execution.
+
+- **[Dramatiq](https://github.com/Bogdanp/dramatiq)** [![GitHub stars](https://img.shields.io/github/stars/Bogdanp/dramatiq?style=social&color=white)](https://github.com/Bogdanp/dramatiq/stargazers)  
+  Fast, reliable open-source background task processing library for Python emphasizing simplicity, automatic retries, rate limiting, and multi-threaded worker nodes.
+
+- **[Restate](https://github.com/restatedev/restate)** [![GitHub stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
+  Lightweight open-source distributed runtime written in Rust for building resilient microservices, durable async/await workflows, and stateful worker pools.
+
+- **[Kueue](https://github.com/kubernetes-sigs/kueue)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/kueue?style=social&color=white)](https://github.com/kubernetes-sigs/kueue/stargazers)  
+  Official Kubernetes SIG open-source job queueing controller managing cluster quotas, multi-tenant resource sharing, and dynamic worker pod admission.
+
+- **[Taskiq](https://github.com/taskiq-python/taskiq)** [![GitHub stars](https://img.shields.io/github/stars/taskiq-python/taskiq?style=social&color=white)](https://github.com/taskiq-python/taskiq/stargazers)  
+  Modern open-source asynchronous distributed task queue for Python with native `asyncio` support, dependency injection, and pluggable worker brokers.
+
+- **[Karpenter](https://github.com/kubernetes-sigs/karpenter)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/karpenter?style=social&color=white)](https://github.com/kubernetes-sigs/karpenter/stargazers)  
+  Open-source Kubernetes node lifecycle manager for just-in-time worker node provisioning and automated cluster consolidation.
 
 ### Additional Strong Open-Source Options
-
-
-
-- **[Karpenter](https://github.com)** for just-in-time Kubernetes worker node provisioning and automated cluster consolidation.
-
-- **[Argo Workflows](https://github.com)** for container-native parallel DAG execution and step-based worker pods on Kubernetes.
-
-- **[SkyPilot](https://github.com)** for launching and managing distributed batch and GPU worker clusters across any cloud provider seamlessly.
-
-- **[Apache Airflow (CeleryExecutor / KubernetesExecutor)](https://github.com)** for orchestrating scheduled data pipelines across distributed worker pools.
 
 - Many community **Redis + Python/Go worker boilerplates** and **Kubernetes GPU operator + Ray cluster Helm charts**.
 
