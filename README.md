@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global distributed compute, serverless worker, and cloud orchestration market is valued at over **$35B+ annually** and is growing rapidly with the surge in AI inference, batch processing, and event-driven microservices. The sector is **moderately fragmented**: hyperscale data platforms like Databricks dominate enterprise analytics, while specialized serverless GPU clouds (Modal, RunPod), durable execution engines (Temporal), and open-source-backed task queues (Trigger.dev, Prefect) compete across developer-first and AI-native workloads.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
